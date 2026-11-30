@@ -1,0 +1,1 @@
+{"log":{"loglevel":"warning"},"inbounds":[{"listen":"0.0.0.0","port":__PORT__,"protocol":"vless","settings":{"clients":[{"id":"f5356f43-876c-4f03-83da-c176c45d1200"}],"decryption":"none"},"streamSettings":{"network":"ws","wsSettings":{"path":"/ws"}},"sniffing":{"enabled":true,"destOverride":["http","tls"]}}],"outbounds":[{"protocol":"freedom","tag":"direct"}]}
